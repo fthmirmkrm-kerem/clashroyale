@@ -1,0 +1,30 @@
+#include <iostream>
+#include <string>
+using namespace std;
+class Karakter{
+    public:
+    string adi;
+    int can;
+    void kosma(){
+        cout<<adi<<"Koşuyor"<<endl;
+    }
+};
+
+int main()
+{
+    Karakter karakter1;
+    
+    karakter1.adi="PEKKA";
+    karakter1.can=4200;
+    
+    Karakter karakter2;
+    karakter2.adi="Mega Şövalye";
+    karakter2.can=4500;
+    
+    cout<<"Karakter1:"<<karakter1.adi<<endl;
+     cout<<"Karakter2:"<<karakter2.adi<<endl;
+    
+    karakter1.kosma();
+    karakter2.kosma();
+    return 0;
+}
